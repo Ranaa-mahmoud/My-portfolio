@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>My portfolio</title>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/logo.png" alt="Logo" />
+          </a>
+        </div>
+        <input type="checkbox" id="menu-toggle" />
+
+        <label for="menu-toggle" class="menu-icon">
+          <i class="fa-solid fa-bars"></i>
+        </label>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact"> Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section class="home" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Welcome to My Portfolio</h1>
+
+          <p>
+            Hi, I'm <strong>Rana Mahmoud</strong> 👋 Front-End Developer.
+            Discover my latest projects, skills, and progress as I continue
+            learning and building modern web applications.
+          </p>
+
+          <a href="#gallery" class="btn">View My Projects</a>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/home.jpg" alt="Home Image" />
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-image">
+          <img src="images/about.jpg" alt="About Me" />
+        </div>
+
+        <div class="about-content">
+          <h2>About Me</h2>
+
+          <p>
+            Hi! I'm <strong>Rana Mahmoud</strong>, a passionate Front-End
+            Developer who enjoys creating modern and responsive websites using
+            HTML and CSS.
+          </p>
+
+          <p>
+            I'm currently learning JavaScript and React, and I love turning
+            ideas into beautiful, user-friendly web experiences.
+          </p>
+
+          <a href="#contact" class="btn">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <header class="section-header">
+          <h2>My Services</h2>
+          <p>Here are some of the services I can provide.</p>
+        </header>
+
+        <div class="services-container">
+          <article class="card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Front-End Development</h3>
+            <p>
+              Building responsive and interactive websites using HTML, CSS, and
+              JavaScript.
+            </p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Responsive Web Design</h3>
+            <p>
+              Creating websites that look great on desktop, tablet, and mobile
+              devices.
+            </p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+            <h3>SEO Optimization</h3>
+            <p>
+              Optimizing website structure with semantic HTML and SEO best
+              practices.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <header class="section-header">
+          <h2>My Projects</h2>
+          <p>Some of the projects I have built during my learning journey.</p>
+        </header>
+
+        <div class="gallery-container">
+          <figure class="gallery-item">
+            <img src="images/todo.png" alt="To Do List" />
+            <figcaption>
+              <h3>To Do List</h3>
+              <p>A simple task management application.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/FoodRecipe-Project.png" alt="Food Recipe" />
+            <figcaption>
+              <h3>Food Recipe</h3>
+              <p>A responsive website for delicious recipes.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/candleproject.png" alt="Candle Store" />
+            <figcaption>
+              <h3>Candle Store</h3>
+              <p>An elegant online candle shopping page.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/PMS-Project.png" alt="PMS" />
+            <figcaption>
+              <h3>Personal Management</h3>
+              <p>A personal management system interface.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <header class="section-header">
+          <h2>Contact Me</h2>
+          <p>Feel free to contact me anytime. I'd love to hear from you!</p>
+        </header>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+
+          <input type="email" placeholder="Your Email" required />
+
+          <textarea placeholder="Your Message" rows="6" required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-box">
+            <h3>My Portfolio</h3>
+            <p>
+              A simple portfolio showcasing my projects, skills, and learning
+              journey in Front-End Development.
+            </p>
+          </div>
+
+          <nav class="footer-box">
+            <h3>Quick Links</h3>
+
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <section class="footer-box">
+            <h3>Services</h3>
+
+            <ul>
+              <li>Front-End</li>
+              <li>Responsive Design</li>
+              <li>SEO</li>
+            </ul>
+          </section>
+
+          <address class="footer-box">
+            <h3>Contact</h3>
+
+            <p><i class="fa-solid fa-envelope"></i> rana@gmail.com</p>
+
+            <p><i class="fa-solid fa-phone"></i> +20 100 000 0000</p>
+
+            <div class="social">
+              <a href="#"><i class="fa-brands fa-github"></i></a>
+
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+          </address>
+        </div>
+
+        <hr />
+        <div class="footer-bottom">
+          <p class="copyright">© 2026 Rana Mahmoud | All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
